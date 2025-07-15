@@ -27,7 +27,7 @@ To get the bot up and running, please follow these steps in order.
 
 Before you touch any code, you must first create the bot on Discord's Developer Portal. This process will give you the essential **Bot Token** and **IDs** that you will need to configure the project later.
 
-*   **[➡️ Proceed to the Discord Setup Guide](Discord-Setup-Guide)**
+*   **[➡️ Proceed to the Discord Setup Guide](Discord-Setup)**
 
 #### Step 2: Get the Code by Cloning the Repository
 
