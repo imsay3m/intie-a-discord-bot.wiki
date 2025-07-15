@@ -1,5 +1,3 @@
-## 📄 Page: Home
-
 # Welcome to the Anonymous Moderator Bot Wiki!
 
 Welcome to the official documentation for the Anonymous Discord Moderator Bot. This wiki provides all the information you need to set up, run, and understand this powerful moderation tool.
