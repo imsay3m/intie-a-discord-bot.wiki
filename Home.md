@@ -50,10 +50,17 @@ This will create a new folder on your computer with the same name as the reposit
 cd your-repository-name
 ```
 
-### Next Steps
+#### Step 3: Deployment
 
 Now that you have the bot configured on Discord and have the code on your machine, you need to decide how you want to run it. Please choose one of the following hosting guides:
 
 *   **[➡️ Running the Bot Locally](Running-the-Bot-Locally)** (Recommended for development and 24/7 self-hosting)
 *   **[➡️ Running the Bot on Google Colab](Running-the-Bot-on-Google-Colab)** (Easy for testing and short-term use)
 *   **[➡️ Running the Bot on Google Colab](Customizing-the-FAQ-(-info-Command))** (How to add, edit, or remove questions and answers for both local and Google Colab setups)
+
+
+#### Step 4: Customizing the Bot's Knowledge
+
+One of the most powerful features of this bot is the `/info` command. You can easily add your own questions and answers to make the bot a true information hub for your community. To learn how, see the guide below:
+
+*   **[➡️ Customizing the FAQ (/info Command)](Customizing-the-FAQ-(-info-Command))**
