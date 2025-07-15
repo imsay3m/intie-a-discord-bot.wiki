@@ -1,4 +1,4 @@
-# Welcome to the Running the Bot on Google Colab Setup Page
+# Running the Bot on Google Colab Setup Page
 
 Using Google Colab is a fast and easy way to test the bot or run it for short periods. This guide uses a powerful method that clones the latest code from GitHub while storing your persistent data (database and logs) on your Google Drive.
 
@@ -25,46 +25,45 @@ Using Google Colab is a fast and easy way to test the bot or run it for short pe
 Your new notebook copy contains a single code cell with a user-friendly form at the top.
 
 1.  **Enter Your Secrets**: In the form fields, carefully paste your `BOT_TOKEN`, `GUILD_ID`, and `ADMIN_ROLE_ID`.
-2.  **Verify GitHub URL**: The `GIT_REPO_URL` should already be filled out correctly. There is no need to change it.
+2.  **Verify GitHub URL**: The `GIT_REPO_URL` should already be filled out correctly.
 3.  **Configure Cogs (Optional)**: Use the checkboxes to enable or disable any command categories you wish.
 4.  **Run the cell**: Click the play button (▶️) on the left of the cell.
 
-*Screenshot placeholder showing the form in the Colab cell with fields to be filled.*
+*Screenshot placeholder showing the form in the Colab cell.*
 `![Colab Form](https://your-image-host.com/colab_form.png)`
 
 ### Step 3: Authorize Google Drive Access
 
-The first time you run the cell, it will need to connect to your Google Drive to store the database and log files.
+The first time you run the cell, it will need to connect to your Google Drive.
 
-1.  A new pop-up window from Google will appear.
+1.  A pop-up window from Google will appear asking for permission.
 2.  Choose the Google account you want to use.
-3.  Review the permissions. The notebook will ask for permission to **"see, edit, create, and delete all of your Google Drive files"**. This permission is necessary for it to create the `discord_bot_data` folder and manage the bot's database and log files inside it.
-4.  Click **"Allow"** to grant access.
+3.  Review the permissions and click **"Allow"** to grant access.
 
-The pop-up window will close, and the script in your Colab notebook will continue automatically. You only need to do this once per notebook session.
+The pop-up window will close, and the script will continue automatically. You only need to do this once per notebook session.
 
-*Screenshot placeholder showing the Google Drive authorization pop-up window.*
+*Screenshot placeholder showing the Google Drive authorization pop-up.*
 `![Google Drive Auth](https://your-image-host.com/colab_auth.png)`
+
+### Step 4: Customize the FAQ (Optional)
+
+One of the bot's best features is the `/info` command, which gets its answers from a `faq.json` file. You can easily customize these questions and answers for your own community.
+
+*   **[➡️ Learn How to Customize the FAQ](/wiki/Customizing-the-FAQ)**
 
 ### What Happens Next?
 
-The script will perform all the necessary setup steps in order:
-1.  Mount your Google Drive.
-2.  Clone the latest version of the bot from GitHub.
-3.  Install all required Python libraries.
-4.  Create a special `discord_bot_data` folder in your Google Drive (if it doesn't already exist).
-5.  **Link the bot's `logs` and `database` files to this persistent folder.**
-6.  Securely create the `.env` file using the credentials you provided in the form.
-7.  Finally, it will start the bot.
+The script performs all setup steps in order:
+1.  Mounts your Google Drive.
+2.  Clones the latest version of the bot from GitHub.
+3.  Installs all required Python libraries.
+4.  Creates a special `discord_bot_data` folder in your Google Drive.
+5.  **Links the bot's `logs` and `database` files to this persistent folder.**
+6.  Securely creates the `.env` file from the form.
+7.  Finally, it starts the bot.
 
 The bot's console output will appear below the cell.
 
 ### How Data Persistence Works
 
 By running this notebook, a new folder named **`discord_bot_data`** will be created at the root of your Google Drive.
-
-Inside this folder, you will find:
-*   `moderation.db` (your warnings database)
-*   `logs/` (your moderation logs folder)
-
-Because these files are stored on your Google Drive, **your data will be safe and will be automatically reloaded** every time you run the notebook. You can stop the session and come back later, and your warning history will still be there.
