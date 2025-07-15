@@ -4,7 +4,7 @@ Running the bot on your own computer or a dedicated server (like a VPS or Raspbe
 
 ### Prerequisites
 
-*   You have already followed the **[Discord Setup Guide](Discord-Setup-Guide)** and have your Bot Token, Server ID, and Admin Role ID.
+*   You have already followed the **[Discord Setup Guide](Discord-Setup)** and have your Bot Token, Server ID, and Admin Role ID.
 *   You have already **[cloned the repository](Home)** to your local machine.
 *   You have Python 3.8+ and Git installed.
 
