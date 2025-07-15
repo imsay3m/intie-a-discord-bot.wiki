@@ -13,8 +13,7 @@ Using Google Colab is a fast and easy way to test the bot or run it for short pe
 
 1.  Click the link below to open the official launcher notebook for this bot.
 
-    **➡️ [Click Here to Open the Google Colab Launcher](https://your-link-to-the-colab-notebook.com)**
-    *(Replace this with the actual shareable link to your notebook)*
+    **➡️ [Click Here to Open the Google Colab Launcher](https://colab.research.google.com/drive/1RCBP9v1jkejOItvYX15raB2DfPkYSUSp?usp=sharing)**
 
 2.  You must create your own copy to save your changes. Go to **"File" -> "Save a copy in Drive"**. This will open a new tab with your personal copy of the notebook that you can now use.
 
