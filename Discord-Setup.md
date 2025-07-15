@@ -1,4 +1,4 @@
-# Discord Setup Guide
+# Welcome to the Discord Setup Guide
 
 Before you can run the bot's code, you need to create a "Bot Application" on Discord and invite it to your server with the correct permissions. This guide will walk you through the entire process.
 
