@@ -57,8 +57,14 @@ This crucial file stores your secrets and server-specific configuration, keeping
     ENABLE_COG_INFO=True
     ENABLE_COG_HELP=True
     ```
+### Step 3: Customize the FAQ (Optional)
 
-### Step 3: Run the Bot!
+One of the bot's best features is the `/info` command, which gets its answers from a `faq.json` file. You can easily customize these questions and answers for your own community.
+
+*   **[➡️ Learn How to Customize the FAQ](/wiki/Customizing-the-FAQ)**
+
+
+### Step 4: Run the Bot!
 
 With the virtual environment activated and the `.env` file configured, you are ready to launch the bot.
 
