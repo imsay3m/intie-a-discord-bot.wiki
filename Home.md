@@ -56,3 +56,4 @@ Now that you have the bot configured on Discord and have the code on your machin
 
 *   **[➡️ Running the Bot Locally](Running-the-Bot-Locally)** (Recommended for development and 24/7 self-hosting)
 *   **[➡️ Running the Bot on Google Colab](Running-the-Bot-on-Google-Colab)** (Easy for testing and short-term use)
+*   **[➡️ Running the Bot on Google Colab](Customizing-the-FAQ-(-info-Command))** (How to add, edit, or remove questions and answers for both local and Google Colab setups)
