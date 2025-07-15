@@ -61,7 +61,7 @@ This crucial file stores your secrets and server-specific configuration, keeping
 
 One of the bot's best features is the `/info` command, which gets its answers from a `faq.json` file. You can easily customize these questions and answers for your own community.
 
-*   **[➡️ Learn How to Customize the FAQ](/wiki/Customizing-the-FAQ)**
+*   **[➡️ Learn How to Customize the FAQ](Customizing-the-FAQ-(-info-Command))**
 
 
 ### Step 4: Run the Bot!
