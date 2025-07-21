@@ -41,22 +41,36 @@ This crucial file stores your secrets and server-specific configuration, keeping
 3.  Replace the placeholder text with the actual Token and IDs you gathered during the Discord Setup.
 
     ```env
-    # ---------------------------------
-    #      *** CONFIGURATION ***
-    # ---------------------------------
+    # Do NOT share this file with anyone once it contains your bot token.
 
     # --- Core Bot Secrets (Required) ---
+    # Get these from the Discord Developer Portal and your server.
     BOT_TOKEN=PASTE_YOUR_BOT_TOKEN_HERE
     GUILD_ID=PASTE_YOUR_SERVER_ID_HERE
     ADMIN_ROLE_ID=PASTE_YOUR_ADMIN_ROLE_ID_HERE
 
+
+    # --- /task Command Configuration (Required if Task Cog is enabled) ---
+    # The channel where admins can USE the /task command.
+    TASK_COMMAND_CHANNEL_ID=PASTE_THE_COMMAND_CHANNEL_ID_HERE
+
+    # The channel where the bot will POST the task message.
+    TASK_TARGET_CHANNEL_ID=PASTE_THE_TARGET_CHANNEL_ID_HERE
+
+    # The predefined message for the /task command. Use '\n' for new lines.
+    TASK_MESSAGE="**Weekly Task Reminder**\nPlease remember to submit your weekly reports by Friday at 5 PM.\nThank you for your hard work!"
+
+
     # --- Cog Enable/Disable Switches (Optional) ---
-    # Set to True to enable a command category, or False to disable it.
+    # Set a value to True to enable the command category, or False to disable it.
+    # If a variable is left out, it will default to being enabled.
     ENABLE_COG_MODERATION=True
     ENABLE_COG_MESSAGING=True
     ENABLE_COG_INFO=True
     ENABLE_COG_HELP=True
-    ```
+    ENABLE_COG_TASK=True
+    ```     
+
 ### Step 3: Customize the FAQ (Optional)
 
 One of the bot's best features is the `/info` command, which gets its answers from a `faq.json` file. You can easily customize these questions and answers for your own community.
