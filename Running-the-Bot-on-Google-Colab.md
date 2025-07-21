@@ -22,14 +22,18 @@ Using Google Colab is a fast and easy way to test the bot or run it for short pe
 
 ### Step 2: Fill Out the Form and Run
 
-Your new notebook copy contains a single code cell with a user-friendly form at the top.
+Your new notebook copy contains a single code cell with a user-friendly form at the top. You only need to fill out this form and run the cell.
 
-1.  **Enter Your Secrets**: In the form fields, carefully paste your `BOT_TOKEN`, `GUILD_ID`, and `ADMIN_ROLE_ID`.
+1.  **Enter Your Core Secrets**: In the form fields, carefully paste your `BOT_TOKEN`, `GUILD_ID`, and `ADMIN_ROLE_ID`.
 2.  **Verify GitHub URL**: The `GIT_REPO_URL` should already be filled out correctly.
-3.  **Configure Cogs (Optional)**: Use the checkboxes to enable or disable any command categories you wish.
-4.  **Run the cell**: Click the play button (▶️) on the left of the cell.
+3.  **Configure the `/task` Command**:
+    *   `TASK_COMMAND_CHANNEL_ID`: Paste the Channel ID where you want to be able to *use* the `/task` command.
+    *   `TASK_TARGET_CHANNEL_ID`: Paste the Channel ID where the bot should *post* the task message.
+    *   `TASK_MESSAGE`: Edit the predefined message that the `/task` command will send. Use `\n` for new lines.
+4.  **Configure Cogs (Optional)**: Use the checkboxes to enable or disable any command categories you wish. Ensure `ENABLE_COG_TASK` is checked if you want to use the `/task` command.
+5.  **Run the cell**: Click the play button (▶️) on the left of the cell to start the bot.
 
-*Screenshot placeholder showing the form in the Colab cell.*
+*Screenshot placeholder showing the form in the Colab cell with all fields.*
 `![Colab Form](https://your-image-host.com/colab_form.png)`
 
 ### Step 3: Authorize Google Drive Access
