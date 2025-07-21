@@ -14,7 +14,7 @@ This bot is designed from the ground up for moderation teams who want to maintai
 *   **Anonymous Moderation**: All moderation commands (`/kick`, `/ban`, etc.) post clean, anonymous embeds, presenting a unified front from the moderation team.
 *   **Internal Accountability**: Every action is logged in a private file with the responsible moderator's ID and a timestamp, ensuring a complete audit trail.
 *   **Persistent Warning System**: A full-featured warning system using a local SQLite database with commands to warn, view private history, show public history, and clear records.
-*   **Flexible Messaging**: Powerful `/announce` and `/say` commands for creating custom, anonymous embeds with title, description, and color support.
+*   **Flexible Messaging**: Powerful `/announce` commands for creating custom, anonymous embeds with title, description, and color support. While `/say` commands for creating a general message.
 *   **Dynamic Help System**: An interactive, MEE6-style `/help` menu with a dropdown to browse commands by category.
 *   **Interactive FAQ**: A self-updating `/info` command with autocomplete that pulls Q&A from an easy-to-edit `faq.json` file.
 *   **Highly Configurable**: Easily enable or disable entire command categories (`Moderation`, `Help`, etc.) by editing the `.env` file.
